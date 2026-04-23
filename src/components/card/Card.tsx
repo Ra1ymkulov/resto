@@ -23,7 +23,7 @@ export const Card = ({ item, category, reverse }: CardProps) => {
       const i = item as ChickenItem;
       return (
         <div className={`${scss.card} ${reverse ? scss.reverse : ""}`}>
-          <img className={scss.image} src={i.image} />
+          <img loading="lazy" className={scss.image} src={i.image} />
           <div
             className={`${scss.content} ${reverse ? scss.contentReverse : ""}`}
           >
@@ -39,7 +39,7 @@ export const Card = ({ item, category, reverse }: CardProps) => {
       const i = item as MixItem;
       return (
         <div className={scss.cardMix}>
-          <img className={scss.image} src={i.image} />
+          <img loading="lazy" className={scss.image} src={i.image} />
           <div className={scss.content}>
             <h1 className={scss.title}>{i.name}</h1>
             <p className={scss.text}>{i.description}</p>
@@ -54,7 +54,7 @@ export const Card = ({ item, category, reverse }: CardProps) => {
       const i = item as SimpleItem;
       return (
         <div className={`${scss.card} ${reverse ? scss.reverse : ""}`}>
-          <img className={scss.image} src={i.image} />
+          <img loading="lazy" className={scss.image} src={i.image} />
           <div
             className={`${scss.content} ${reverse ? scss.contentReverse : ""}`}
           >
@@ -68,7 +68,7 @@ export const Card = ({ item, category, reverse }: CardProps) => {
       const i = item as SimpleItem;
       return (
         <div className={`${scss.cardWok} ${reverse ? scss.reverse : ""}`}>
-          <img className={scss.imageWok} src={i.image} />
+          <img loading="lazy" className={scss.imageWok} src={i.image} />
           <div
             className={`${scss.content} ${reverse ? scss.contentReverse : ""}`}
           >
@@ -83,7 +83,7 @@ export const Card = ({ item, category, reverse }: CardProps) => {
       const i = item as PizzaItem;
       return (
         <div className={`${scss.cardPizza} ${reverse ? scss.reverse : ""}`}>
-          <img className={scss.image} src={i.image} />
+          <img loading="lazy" className={scss.image} src={i.image} />
           <div
             className={`${scss.contentPizza} ${
               reverse ? scss.contentReverse : ""
