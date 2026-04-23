@@ -29,17 +29,15 @@ const Home = () => {
         </div>
       </div>
       <div className="container">
-        <div className={scss.content}>
-          <div className={scss.menu}>
-            {currentSection?.items.map((item, index) => (
-              <Card
-                key={item.id}
-                item={item}
-                category={categories}
-                reverse={index % 2 !== 0}
-              />
-            ))}
-          </div>
+        <div className={scss.menu}>
+          {currentSection?.items.map((item, index) => (
+            <Card
+              key={item.id}
+              item={item}
+              category={categories}
+              reverse={index % 2 !== 0}
+            />
+          ))}
         </div>
       </div>
     </div>

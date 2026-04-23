@@ -1,5 +1,4 @@
 import { LuCircleSlash2 } from "react-icons/lu";
-
 import scss from "./Card.module.scss";
 import {
   AnyItem,
@@ -9,6 +8,7 @@ import {
   PizzaItem,
   SimpleItem,
 } from "@/src/shared/types";
+import Image from "next/image";
 
 interface CardProps {
   item: AnyItem;
@@ -23,7 +23,13 @@ export const Card = ({ item, category, reverse }: CardProps) => {
       const i = item as ChickenItem;
       return (
         <div className={`${scss.card} ${reverse ? scss.reverse : ""}`}>
-          <img loading="lazy" className={scss.image} src={i.image} />
+          <Image
+            className={scss.image}
+            width={144}
+            height={144}
+            src={i.image}
+            alt={i.name}
+          />
           <div
             className={`${scss.content} ${reverse ? scss.contentReverse : ""}`}
           >
@@ -39,7 +45,13 @@ export const Card = ({ item, category, reverse }: CardProps) => {
       const i = item as MixItem;
       return (
         <div className={scss.cardMix}>
-          <img loading="lazy" className={scss.image} src={i.image} />
+          <Image
+            className={scss.imageMix}
+            width={300}
+            height={300}
+            src={i.image}
+            alt={i.name}
+          />
           <div className={scss.content}>
             <h1 className={scss.title}>{i.name}</h1>
             <p className={scss.text}>{i.description}</p>
@@ -54,7 +66,13 @@ export const Card = ({ item, category, reverse }: CardProps) => {
       const i = item as SimpleItem;
       return (
         <div className={`${scss.card} ${reverse ? scss.reverse : ""}`}>
-          <img loading="lazy" className={scss.image} src={i.image} />
+          <Image
+            className={scss.image}
+            width={144}
+            height={144}
+            src={i.image}
+            alt={i.name}
+          />
           <div
             className={`${scss.content} ${reverse ? scss.contentReverse : ""}`}
           >
@@ -64,11 +82,18 @@ export const Card = ({ item, category, reverse }: CardProps) => {
         </div>
       );
     }
+
     case "wok": {
       const i = item as SimpleItem;
       return (
         <div className={`${scss.cardWok} ${reverse ? scss.reverse : ""}`}>
-          <img loading="lazy" className={scss.imageWok} src={i.image} />
+          <Image
+            className={scss.imageWok}
+            width={144}
+            height={144}
+            src={i.image}
+            alt={i.name}
+          />
           <div
             className={`${scss.content} ${reverse ? scss.contentReverse : ""}`}
           >
@@ -83,7 +108,13 @@ export const Card = ({ item, category, reverse }: CardProps) => {
       const i = item as PizzaItem;
       return (
         <div className={`${scss.cardPizza} ${reverse ? scss.reverse : ""}`}>
-          <img loading="lazy" className={scss.image} src={i.image} />
+          <Image
+            className={scss.imagePizza}
+            width={150}
+            height={150}
+            src={i.image}
+            alt={i.name}
+          />
           <div
             className={`${scss.contentPizza} ${
               reverse ? scss.contentReverse : ""
