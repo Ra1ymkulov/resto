@@ -1,0 +1,122 @@
+// Card.module.scss
+
+.card {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 10px;
+
+  &.reverse {
+    flex-direction: row-reverse;
+  }
+}
+.cardWok {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 10px;
+  &.reverse {
+    flex-direction: row-reverse;
+  }
+  .imageWok {
+    max-width: 144px;
+    width: 100%;
+    border-radius: 50%;
+  }
+}
+.cardPizza {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 10px;
+  &.reverse {
+    flex-direction: row-reverse;
+  }
+  img {
+    border-radius: 50%;
+  }
+  .contentPizza {
+    display: flex;
+    flex-direction: column;
+    max-width: 240px;
+    width: 100%;
+    gap: 10px;
+    .totalPrice {
+      display: flex;
+      flex-direction: column;
+      border: 1px solid #8f8f8f;
+      width: 100%;
+      .sizes {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        border-bottom: 1px solid #8f8f8f;
+        p {
+          &:first-child {
+            border-right: 1px solid #8f8f8f;
+          }
+          font-size: 10px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          gap: 10px;
+          background: #8f8f8f85;
+        }
+      }
+      .prices {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        p {
+          font-size: 10px;
+          text-align: center;
+          &:first-child {
+            border-right: 1px solid #8f8f8f;
+          }
+        }
+      }
+    }
+  }
+}
+.cardMix {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  img {
+    max-width: 300px;
+    width: 100%;
+  }
+  .content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+}
+.image {
+  max-width: 144px;
+  width: 100%;
+}
+
+.content {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-start;
+  text-align: start;
+
+  &.contentReverse {
+    align-items: flex-end;
+    text-align: end;
+  }
+}
+
+.title {
+  font-size: clamp(18px, 2.8vw + 11px, 25px);
+}
+
+.text {
+  font-size: clamp(16px, 1.6vw + 12px, 20px);
+}

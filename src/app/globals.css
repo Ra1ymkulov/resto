@@ -1,0 +1,15 @@
+@import "tailwindcss";
+* {
+  padding: 0;
+  margin: 0;
+}
+body {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("./../../public/ex.avif");
+  color: white;
+}
+.container {
+  max-width: 600px;
+  width: 90%;
+  margin-inline: auto;
+}

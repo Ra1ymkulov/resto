@@ -1,0 +1,49 @@
+.home {
+  padding-bottom: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  .header {
+    padding-block: 20px;
+    width: 100%;
+    .contentHeader {
+      display: flex;
+      align-items: center;
+      flex-direction: column;
+      justify-content: center;
+      gap: 20px;
+    }
+    .menutitle {
+      font-size: 30px;
+      font-weight: 500;
+    }
+    .categories {
+      display: flex;
+      align-items: center;
+      justify-content: space-evenly;
+      flex-wrap: wrap;
+      gap: 20px;
+      width: 100%;
+      h4 {
+        text-align: center;
+        cursor: pointer;
+        font-size: 20px;
+      }
+      .active {
+        border-bottom: 1px solid #fff;
+      }
+    }
+    .menu {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      width: 100%;
+    }
+  }
+  .content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+}
