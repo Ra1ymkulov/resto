@@ -3,8 +3,8 @@ import sharp from "sharp";
 import { readdirSync, mkdirSync } from "fs";
 import { join } from "path";
 
-const inputDir = "./public";
-const outputDir = "./public";
+const inputDir = "./public/hr";
+const outputDir = "./public/hr";
 
 // Создаём папку если нет
 mkdirSync(outputDir, { recursive: true });

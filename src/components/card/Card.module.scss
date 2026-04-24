@@ -1,14 +1,73 @@
-// Card.module.scss
-
 .card {
   display: flex;
   flex-direction: row;
   align-items: center;
   justify-content: space-evenly;
   gap: 10px;
-
   &.reverse {
     flex-direction: row-reverse;
+  }
+}
+.cardFast {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 10px;
+  &.reverse {
+    flex-direction: row-reverse;
+  }
+  .contentFast {
+    max-width: 300px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    gap: 10px;
+    p {
+      &:last-child {
+        border: 1px solid #8f8f8f;
+        width: 80%;
+        background: #8f8f8f85;
+      }
+    }
+  }
+}
+.cardSet {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 10px;
+  &.reverse {
+    flex-direction: row-reverse;
+  }
+  .contentSet {
+    max-width: 250px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    .blockPrice {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      text-align: center;
+      width: 100%;
+      border: 1px solid #8f8f8f;
+      p {
+        &:first-child {
+          border-right: 1px solid #8f8f8f;
+          background: #8f8f8f85;
+        }
+        font-size: 14px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+      }
+    }
   }
 }
 .cardWok {
@@ -20,11 +79,6 @@
   &.reverse {
     flex-direction: row-reverse;
   }
-  // .imageWok {
-  //   max-width: 144px;
-  //   width: 100%;
-  //   border-radius: 50%;
-  // }
 }
 .cardPizza {
   display: flex;
@@ -83,22 +137,28 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  // img {
-  //   max-width: 300px;
-  //   width: 100%;
-  // }
+  gap: 10px;
   .content {
     display: flex;
     flex-direction: column;
     align-items: center;
     text-align: center;
+    max-width: 340px;
+    width: 100%;
+    p {
+      &:last-child {
+        width: 100%;
+        border: 1px solid #8f8f8f;
+        background: #8f8f8f85;
+      }
+    }
+  }
+  .imageMix {
+    max-width: 250px;
+    width: 100%;
+    border-radius: 20px;
   }
 }
-// .image {
-//   max-width: 144px;
-//   width: 100%;
-// }
-
 .content {
   padding: 10px;
   display: flex;
@@ -106,17 +166,14 @@
   gap: 8px;
   align-items: flex-start;
   text-align: start;
-
   &.contentReverse {
     align-items: flex-end;
     text-align: end;
   }
 }
-
 .title {
   font-size: clamp(18px, 2.8vw + 11px, 25px);
 }
-
 .text {
   font-size: clamp(16px, 1.6vw + 12px, 20px);
 }
@@ -126,13 +183,11 @@
   height: auto !important;
   flex-shrink: 0;
 }
-
 .imageMix {
   max-width: 300px;
   width: 100% !important;
   height: auto !important;
 }
-
 .imageWok {
   max-width: 144px;
   width: 100% !important;
@@ -140,7 +195,6 @@
   border-radius: 50%;
   flex-shrink: 0;
 }
-
 .imagePizza {
   max-width: 150px;
   width: 100% !important;

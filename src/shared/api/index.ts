@@ -728,7 +728,7 @@ export const data = [
   {
     id: 1,
     category: "spicy_chicken",
-    title: "Чикен",
+    title: "Чикен Острый",
     items: [
       {
         id: 1,
@@ -760,28 +760,28 @@ export const data = [
       },
       {
         id: 5,
-        name: "Острый",
+        name: "Чикен",
         count: "6 шт",
         price: 355,
         image: "/IMG_3740.webp",
       },
       {
         id: 6,
-        name: "Острый",
+        name: "Чикен",
         count: "12 шт",
         price: 565,
         image: "/IMG_3739.webp",
       },
       {
         id: 7,
-        name: "Острый",
+        name: "Чикен",
         count: "18 шт",
         price: 735,
         image: "/IMG_3738.webp",
       },
       {
         id: 8,
-        name: "Острый",
+        name: "Чикен",
         count: "24 шт",
         price: 998,
         image: "/IMG_3737.webp",
@@ -960,7 +960,12 @@ export const data = [
     items: [
       { id: 1, name: "Wok с курицей", price: 250, image: "/IMG_3549.webp" },
       { id: 2, name: "Wok с говядиной", price: 250, image: "/IMG_3548.webp" },
-      { id: 3, name: "Рис с курицей", price: 250, image: "/IMG_3547.webp" },
+      {
+        id: 3,
+        name: "Рис с курицей",
+        price: 250,
+        image: "/IMG_3749.webp",
+      },
     ],
   },
   {
@@ -968,19 +973,19 @@ export const data = [
     category: "fastfood",
     title: "Фастфуд",
     items: [
-      {
-        id: 1,
-        name: "Хот-дог с охотничьей колбасой",
-        price: 170,
-        image: "/IMG_3641.webp",
-      },
-      {
-        id: 2,
-        name: "Хот-дог с говядиной",
-        price: 170,
-        image: "/IMG_3641.webp",
-      },
-      { id: 3, name: "Хот-дог с курицей", price: 170, image: "/IMG_3641.webp" },
+      // {
+      //   id: 1,
+      //   name: "Хот-дог с охотничьей колбасой",
+      //   price: 170,
+      //   image: "/IMG_3641.webp",
+      // },
+      // {
+      //   id: 2,
+      //   name: "Хот-дог с говядиной",
+      //   price: 170,
+      //   image: "/IMG_3641.webp",
+      // },
+      // { id: 3, name: "Хот-дог с курицей", price: 170, image: "/IMG_3641.webp" },
       {
         id: 4,
         name: "Шаурма с говядиной",

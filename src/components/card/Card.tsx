@@ -22,7 +22,7 @@ export const Card = ({ item, category, reverse }: CardProps) => {
     case "chicken": {
       const i = item as ChickenItem;
       return (
-        <div className={`${scss.card} ${reverse ? scss.reverse : ""}`}>
+        <div className={`${scss.cardSet} ${reverse ? scss.reverse : ""}`}>
           <Image
             className={scss.image}
             width={144}
@@ -31,11 +31,15 @@ export const Card = ({ item, category, reverse }: CardProps) => {
             alt={i.name}
           />
           <div
-            className={`${scss.content} ${reverse ? scss.contentReverse : ""}`}
+            className={`${scss.contentSet} ${
+              reverse ? scss.contentReverse : ""
+            }`}
           >
             <h1 className={scss.title}>{i.name}</h1>
-            <p className={scss.text}>{i.count}</p>
-            <p className={scss.text}>{i.price} сом</p>
+            <div className={scss.blockPrice}>
+              <p className={scss.text}>{i.count}</p>
+              <p className={scss.text}>{i.price} сом</p>
+            </div>
           </div>
         </div>
       );
@@ -44,7 +48,7 @@ export const Card = ({ item, category, reverse }: CardProps) => {
     case "mix": {
       const i = item as MixItem;
       return (
-        <div className={scss.cardMix}>
+        <div className={`${scss.cardMix}`}>
           <Image
             className={scss.imageMix}
             width={300}
@@ -52,7 +56,7 @@ export const Card = ({ item, category, reverse }: CardProps) => {
             src={i.image}
             alt={i.name}
           />
-          <div className={scss.content}>
+          <div className={`${scss.content} `}>
             <h1 className={scss.title}>{i.name}</h1>
             <p className={scss.text}>{i.description}</p>
             <p className={scss.text}>{i.price} сом</p>
@@ -65,7 +69,7 @@ export const Card = ({ item, category, reverse }: CardProps) => {
     case "fastfood": {
       const i = item as SimpleItem;
       return (
-        <div className={`${scss.card} ${reverse ? scss.reverse : ""}`}>
+        <div className={`${scss.cardFast} ${reverse ? scss.reverse : ""}`}>
           <Image
             className={scss.image}
             width={144}
@@ -74,7 +78,9 @@ export const Card = ({ item, category, reverse }: CardProps) => {
             alt={i.name}
           />
           <div
-            className={`${scss.content} ${reverse ? scss.contentReverse : ""}`}
+            className={`${scss.contentFast} ${
+              reverse ? scss.contentReverse : ""
+            }`}
           >
             <h1 className={scss.title}>{i.name}</h1>
             <p className={scss.text}>{i.price} сом</p>
